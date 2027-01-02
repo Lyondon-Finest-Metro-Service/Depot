@@ -13,6 +13,7 @@ description:
   en:
     - The map of the stabling sidings, with each train's position and next departure.
     - Under construction. The map is right. The train count is not, yet.
+icon: icon.png
 poster: poster.png
 posterAlt:
   fr: Un faisceau de voies s'ouvre en éventail vers la droite.
